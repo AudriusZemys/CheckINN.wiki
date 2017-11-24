@@ -1,4 +1,5 @@
-### Business cases for how a user should experience and use the application
+# Vision of user experience
+## How a user should be experiencing and using the applciation
 1. Desktop. An app should have it‘s own logo.
 2. First use of the app – hello screen with sign-up or login options. (if logged in – no need to re-do it). Best option would be if the login would be possible with using Facebook. Information that we need about the user – e-mail, name, surname, that actually doesnt matter, we just need to identify every user in some way. This point will be detalised later, at this moment – we don‘t care much about the info we need, except maybe choosing his own region would be logical, just to make sure the prices are more or less correct?
 3. Alphabetical list of his bought goods should be the main componet of the app. From there he should navigate. The list should have „Favorites“ section, where he could follow the most important goods for himself. Every good on this list must have it‘s best price (or price range) on the right. On this screen (currently unclear in what way, but whatever) user should be able to:
